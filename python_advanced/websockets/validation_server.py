@@ -20,8 +20,8 @@ async def handle_client(websocket) -> None:
 
 
 async def main() -> None:
-    """Start the WebSocket validation server on localhost:8765."""
-    async with websockets.serve(handle_client, "localhost", 8765):
+    """Start the WebSocket validation server on 127.0.0.1:8765."""
+    async with websockets.serve(handle_client, "127.0.0.1", 8765):
         await asyncio.Future()
 
 
