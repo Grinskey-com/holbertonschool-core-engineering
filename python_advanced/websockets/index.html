@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebSocket Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="chat">
+    <header>
+      <h1>WebSocket Chat</h1>
+      <span id="status" class="status offline">Connecting...</span>
+    </header>
+
+    <ul id="messages" aria-live="polite"></ul>
+
+    <div class="composer">
+      <input id="username" type="text" placeholder="Name" value="Guest" maxlength="20">
+      <input id="message" type="text" placeholder="Type a message..." autocomplete="off">
+      <button id="send" type="button" disabled>Send</button>
+    </div>
+  </main>
+  <script src="chat.js"></script>
+</body>
+</html>
